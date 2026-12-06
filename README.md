@@ -1,6 +1,7 @@
 # Ex-4.-Scenario-Based-Report-Development-Utilizing-Diverse-Prompting-Techniques
 
 **Name: Mohana Priya D**
+
 **Reg No.: 212225230182**
 
 Objective: The goal of this experiment is to design and develop an AI-powered chatbot that can handle customer inquiries, provide support, and improve customer experience in a retail environment. Create prompts using various AI prompting techniques to guide your experiment, data collection, analysis, and report creation.
@@ -21,6 +22,7 @@ To design and develop an AI-powered chatbot that handles customer inquiries, pro
 10. Stop the experiment.
 
 ## Prompt:
+
 1 – Straightforward Prompting
 
 Act as a retail customer support chatbot.
@@ -62,7 +64,8 @@ Apologize politely, explain how to track the order,
 and provide suitable solutions.
 
 ## Output:
-ChatGPT:
+
+CHATGPT:
 
 Output 1 – Straightforward Prompting
 
@@ -101,7 +104,8 @@ Customer: My Order ID is 12345.
 
 Chatbot: Thank you! Please use your Order ID on the order tracking page to check the latest status. If the order is delayed, you can contact our delivery support team for further assistance.
 
-Gemini:
+GEMINI:
+
 Output 1 - Straightforward prompting
 
 Hey there! Welcome to customer support. I’m here to help you sort out anything with your shopping—whether you're checking on a delivery, dealing with a tricky product, fixing a payment glitch, or starting a return.
